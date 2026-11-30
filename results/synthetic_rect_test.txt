@@ -1,0 +1,7 @@
+﻿== 合成矩形单元测试 ==
+  期望 area=200 width=20 height=10 aspect=2.0 dice=1 iou=1
+  实际 area=200 width=20 height=10 aspect=2.0
+  实际 dice=1.0 iou=1.0 precision=1.0 recall=1.0 components=1
+  空掩膜: empty=True area=0 width=None dice=1.0 iou=1.0 note=both_empty
+  两连通域: components=2 area=200
+  结果: PASS

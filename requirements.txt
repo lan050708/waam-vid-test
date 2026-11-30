@@ -1,0 +1,6 @@
+# analyze_masks.py 的直接依赖（在 Python 3.13 + numpy 2.1 上测试通过）
+# 推理部分需要上游代码与 PyTorch，不在本仓库范围内。
+
+numpy>=2.0
+opencv-python-headless>=4.9
+matplotlib>=3.8

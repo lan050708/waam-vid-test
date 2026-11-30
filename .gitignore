@@ -1,0 +1,57 @@
+# ---- 数据与权重：CC BY-NC-ND 4.0，禁止再分发，只留本地 ----
+data/
+weights/
+*.mp4
+*.avi
+*.mov
+*.pth
+*.pt
+*.onnx
+*.zip
+
+# ---- 原始标注与按样本衍生的结果（可能是原数据的演绎，未获再分发授权）----
+*_annotations.coco.json
+*.coco.json
+local_results/
+results/local/
+**/pred_masks/
+**/gt_masks/
+**/raw_frames/
+**/overlay*/
+**/*_overlay.jpg
+**/*_contour.jpg
+*.npy
+
+# ---- 含原始画面的图像：默认全部忽略（确有必要时用 git add -f）----
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---- 编辑器与系统 ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- 密钥与凭据 ----
+.env
+.env.*
+*.pem
+*.key
+*.p12
+kaggle.json
+secrets.*
